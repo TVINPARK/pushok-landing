@@ -32,10 +32,10 @@
         const empty = document.createElement('div');
         empty.className = 'ticket-empty';
         const paw = document.createElement('img');
-        paw.src = 'assets/pushok-logo.png';
+        paw.src = 'assets/pushok-logo-blue.png';
         paw.alt = '';
-        paw.width = 72;
-        paw.height = 72;
+        paw.width = 1198;
+        paw.height = 710;
         const text = document.createElement('span');
         text.textContent = 'Фото акции — в посте во «ВКонтакте»';
         empty.append(paw, text);

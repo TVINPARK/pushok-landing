@@ -84,39 +84,14 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .logo {
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
   text-decoration: none;
 }
 
-.logo-mark {
-  flex-shrink: 0;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  object-fit: cover;
-}
-
-.logo-text {
-  display: flex;
-  flex-direction: column;
-  color: var(--blue);
-}
-
-.logo-text strong {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 26px;
-  line-height: 1;
-  letter-spacing: -.02em;
-}
-
-.logo-text small {
-  margin-top: 4px;
-  color: var(--muted);
-  font-weight: 700;
-  font-size: 10.5px;
-  line-height: 1;
-  letter-spacing: .13em;
-  text-transform: uppercase;
+.logo-img {
+  display: block;
+  width: auto;
+  height: 72px;
 }
 
 .nav {
@@ -1130,9 +1105,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 
 .ticket-empty img {
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
+  width: 92px;
+  height: auto;
 }
 
 .ticket-title {
@@ -1255,7 +1229,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 
 .visit-text {
-  max-width: 356px;
+  max-width: none;
+  padding-right: 112px;
   color: var(--ink);
   font-weight: 500;
   font-size: 20px;
@@ -1318,15 +1293,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .link-blue:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-.visit-paw {
+.visit-logo {
   position: absolute;
-  right: 26px;
-  top: 26px;
-  width: 78px;
-  height: 78px;
-  border-radius: 22px;
-  object-fit: cover;
-  transform: rotate(6deg);
+  right: 28px;
+  top: 30px;
+  width: 100px;
+  height: auto;
 }
 
 /* ============ ПОДВАЛ ============ */
@@ -1346,20 +1318,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .footer-brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  color: var(--white);
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 20px;
-  line-height: 1;
-  letter-spacing: -.01em;
+  flex-shrink: 0;
 }
 
 .footer-brand img {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  object-fit: cover;
+  display: block;
+  width: auto;
+  height: 56px;
 }
 
 .footer p {
@@ -1368,6 +1333,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
   font-size: 14px;
   line-height: 1.4;
   text-align: center;
+}
+
+.footer-requisites {
+  color: rgba(255, 255, 255, .68);
+  font-size: 12.5px;
 }
 
 .footer a {
@@ -1577,7 +1547,7 @@ html.modal-open body { overflow: hidden; }
   .visit h2 { font-size: 92px; }
   .visit-hand { margin-top: 40px; font-size: 25px; }
   .visit-card { max-width: 640px; padding: 30px 30px 28px; }
-  .visit-text { max-width: 400px; font-size: 19px; }
+  .visit-text { max-width: none; font-size: 19px; }
   .visit-phone { font-size: 26px; }
 }
 
@@ -1594,9 +1564,7 @@ html.modal-open body { overflow: hidden; }
   .wrap { width: calc(100% - 96px); }
 
   .top-inner { grid-template-columns: auto 1fr auto; gap: 16px; }
-  .logo-mark { width: 42px; height: 42px; }
-  .logo-text strong { font-size: 22px; }
-  .logo-text small { font-size: 9.5px; }
+  .logo-img { height: 62px; }
   .nav { gap: 16px; }
   .nav a { font-size: 14.5px; }
   .nav a[href="#visit"], .nav a[href="#guides"] { display: none; }
@@ -1655,12 +1623,11 @@ html.modal-open body { overflow: hidden; }
   .visit h2 { font-size: 92px; }
   .visit-hand { margin-top: 40px; font-size: 25px; }
   .visit-card { max-width: 640px; padding: 30px 30px 28px; }
-  .visit-text { max-width: 400px; font-size: 19px; }
+  .visit-text { max-width: none; font-size: 19px; }
   .visit-phone { font-size: 26px; }
 
   .footer-inner { gap: 14px; }
-  .footer-brand { font-size: 18px; }
-  .footer-brand img { width: 32px; height: 32px; }
+  .footer-brand img { height: 52px; }
   .footer p { font-size: 13px; }
   .footer a { font-size: 13px; }
 }
@@ -1671,10 +1638,7 @@ html.modal-open body { overflow: hidden; }
 
   .top { height: 68px; }
   .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 10px; height: 68px; }
-  .logo { gap: 8px; }
-  .logo-mark { width: 38px; height: 38px; }
-  .logo-text strong { font-size: 21px; }
-  .logo-text small { margin-top: 3px; font-size: 8.5px; letter-spacing: .1em; }
+  .logo-img { height: 50px; }
   .nav { display: none; }
   .phone-pill { height: 40px; padding: 0 16px; font-size: 13.5px; }
   .phone-full { display: none; }
@@ -1790,8 +1754,8 @@ html.modal-open body { overflow: hidden; }
   .visit-addresses li { align-items: flex-start; gap: 10px; font-size: 14.5px; }
   .visit-addresses li span { width: 26px; height: 26px; margin-top: 1px; font-size: 12.5px; }
   .visit-card { padding: 22px 20px 22px; border-radius: 26px; }
-  .visit-text { max-width: none; padding-right: 60px; font-size: 16.5px; line-height: 1.42; }
-  .visit-paw { right: 18px; top: 18px; width: 58px; height: 58px; border-radius: 18px; }
+  .visit-text { max-width: none; padding-right: 88px; font-size: 16.5px; line-height: 1.42; }
+  .visit-logo { right: 18px; top: 20px; width: 76px; }
   .mini-label { margin-top: 18px; font-size: 11.5px; }
   .visit-phone { font-size: 24px; }
   .visit-hours { font-size: 13.5px; }
@@ -1801,8 +1765,7 @@ html.modal-open body { overflow: hidden; }
 
   .footer { padding: 24px 0; }
   .footer-inner { flex-direction: column; align-items: flex-start; gap: 10px; }
-  .footer-brand { font-size: 18px; }
-  .footer-brand img { width: 32px; height: 32px; }
+  .footer-brand img { height: 50px; }
   .footer p { font-size: 12.5px; text-align: left; }
 }
 
