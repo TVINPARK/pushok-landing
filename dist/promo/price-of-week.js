@@ -1,3 +1,4 @@
+/* pipeline-check */
 /* Автоматически обновляется из сообществ ВКонтакте. Не редактируйте вручную: tools/update_price_of_week.py */
 window.PUSHOK_PROMO = {
   "cities": {
