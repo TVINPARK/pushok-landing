@@ -339,7 +339,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   height: 184px;
   border: 8px solid var(--white);
   border-radius: 50%;
-  background: var(--pink);
+  background: var(--pink-deep);
   color: var(--white);
   text-align: center;
   transform: rotate(-8deg);
@@ -1571,13 +1571,14 @@ html.modal-open body { overflow: hidden; }
   .promo h2 { font-size: 58px; }
   .promo-lead { max-width: 640px; font-size: 18px; }
   .promo-live { width: 520px; max-width: 100%; margin-inline: 0; }
+}
 
-  .guide-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-  .guide-offer { flex-wrap: wrap; gap: 18px 22px; padding: 22px 24px; }
-  .guide-offer-badge { width: 92px; height: 92px; font-size: 32px; }
-  .guide-offer-copy { min-width: 260px; }
-  .guide-offer-title { font-size: 22px; }
-  .guide-offer-fine { font-size: 12.5px; }
+/* Пять чек-листов в ряд на ноутбуках: подпись под названием, чтобы ничего не сжималось */
+@container page (min-width: 1181px) and (max-width: 1400px) {
+  .guide-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+  .guide-meta { flex-direction: column; align-items: flex-start; gap: 4px; padding: 2px 4px 4px; }
+  .guide-name { font-size: 19px; }
+  .guide-dl { font-size: 11px; letter-spacing: .03em; }
 }
 
 /* ============ ПЛАНШЕТ / СРЕДНИЕ КОНТЕЙНЕРЫ ============ */
