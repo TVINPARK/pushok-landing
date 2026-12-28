@@ -1203,11 +1203,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 
 .visit-hand {
-  display: inline-block;
-  margin: 18px 0 0 6px;
+  display: table;
+  margin: 42px 0 0 6px;
   color: var(--white);
   font-size: 27px;
-  transform: rotate(-3deg);
+  transform: rotate(-2deg);
   transform-origin: left center;
 }
 
@@ -1571,6 +1571,14 @@ html.modal-open body { overflow: hidden; }
   .promo h2 { font-size: 58px; }
   .promo-lead { max-width: 640px; font-size: 18px; }
   .promo-live { width: 520px; max-width: 100%; margin-inline: 0; }
+
+  .visit { padding-top: 56px; padding-bottom: 60px; }
+  .visit-wrap { grid-template-columns: 1fr; gap: 28px; }
+  .visit h2 { font-size: 92px; }
+  .visit-hand { margin-top: 40px; font-size: 25px; }
+  .visit-card { max-width: 640px; padding: 30px 30px 28px; }
+  .visit-text { max-width: 400px; font-size: 19px; }
+  .visit-phone { font-size: 26px; }
 }
 
 /* Пять чек-листов в ряд на ноутбуках: подпись под названием, чтобы ничего не сжималось */
@@ -1645,7 +1653,7 @@ html.modal-open body { overflow: hidden; }
   .visit { padding-top: 56px; padding-bottom: 60px; }
   .visit-wrap { grid-template-columns: 1fr; gap: 28px; }
   .visit h2 { font-size: 92px; }
-  .visit-hand { font-size: 25px; }
+  .visit-hand { margin-top: 40px; font-size: 25px; }
   .visit-card { max-width: 640px; padding: 30px 30px 28px; }
   .visit-text { max-width: 400px; font-size: 19px; }
   .visit-phone { font-size: 26px; }
@@ -1777,7 +1785,7 @@ html.modal-open body { overflow: hidden; }
   .visit { padding: 42px 0 46px; }
   .visit-wrap { grid-template-columns: 1fr; gap: 24px; }
   .visit h2 { font-size: 54px; line-height: .98; }
-  .visit-hand { margin-top: 12px; font-size: 19px; }
+  .visit-hand { margin-top: 34px; font-size: 19px; transform: rotate(-1.5deg); }
   .visit-addresses { gap: 10px; margin-top: 18px; }
   .visit-addresses li { align-items: flex-start; gap: 10px; font-size: 14.5px; }
   .visit-addresses li span { width: 26px; height: 26px; margin-top: 1px; font-size: 12.5px; }
