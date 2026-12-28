@@ -1811,9 +1811,9 @@ html.capture .marquee-track { animation: none; transform: none; }
 .hero .dot-sky { background: var(--white); }
 .visit h2 .pink {
   display: inline-block;
-  margin-top: .07em;
-  padding: 0 .08em;
-  border-radius: .14em;
+  margin-top: .28em;
+  padding: .04em .1em .08em;
+  border-radius: .16em;
   background: var(--white);
   color: var(--pink-deep);
   line-height: .98;
