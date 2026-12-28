@@ -49,3 +49,9 @@ git push origin main
 ```
 
 После push автоматически запускается деплой; прогресс виден в Actions → Deploy site to GitHub Pages.
+
+## Кэш
+
+GitHub Pages отдаёт файлы с `Cache-Control: max-age=600` (10 минут). Чтобы у вернувшихся посетителей
+не смешивались старый HTML и новый CSS/JS, при изменении `styles.css` или `app.js` увеличивайте номер
+`?v=` в ссылках внутри `dist/index.html` (сейчас `styles.css?v=11`, `app.js?v=11`).
