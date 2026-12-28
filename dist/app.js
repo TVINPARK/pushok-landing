@@ -11,7 +11,6 @@
     if (!tabs.length || !ticket) return;
 
     const els = {
-      date: document.getElementById('promo-date'),
       media: document.getElementById('promo-media'),
       excerpt: document.getElementById('promo-excerpt'),
       meta: document.getElementById('promo-meta'),
@@ -70,9 +69,8 @@
       const fallbackLayout = count >= 3 ? 'strip' : count === 1 ? 'single' : count === 0 ? 'none' : 'pair-portrait';
       ticket.dataset.layout = entry.layout || fallbackLayout;
 
-      els.date.textContent = entry.dateLabel || '';
       els.excerpt.textContent = entry.excerpt || 'Выгодные предложения для ваших питомцев уже в магазине.';
-      els.meta.textContent = entry.dateLabel ? `${entry.name} · ${entry.dateLabel}` : entry.name || '';
+      els.meta.textContent = entry.name || '';
 
       if (entry.url) {
         els.post.href = entry.url;
