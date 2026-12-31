@@ -10,6 +10,8 @@
 
 - `dist/index.html`, `dist/styles.css`, `dist/app.js` — готовая страница, стили и сценарии.
 - `dist/assets/` — логотип-лапа, фотографии, локальные шрифты и чек-листы (`assets/checklists/`).
+- `dist/yuryuzan/`, `dist/satka/`, `dist/ust-katav/` — городские страницы магазинов с уникальными текстами и разметкой Schema.org `PetStore` (ссылки на них есть в карточках магазинов на главной).
+- `dist/sitemap.xml`, `dist/robots.txt` — карта сайта (главная и три городские страницы) и правила для роботов.
 - `dist/promo/` — автоматически обновляемые данные «Цены недели» (`price-of-week.js`) и фото акций.
 - `tools/update_price_of_week.py` — сборщик «Цены недели» из публичных виджетов ВКонтакте.
 - `.github/workflows/deploy.yml` — публикация `dist/` на GitHub Pages.

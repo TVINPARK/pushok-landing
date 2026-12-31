@@ -23,7 +23,124 @@
   <title>Пушок — заходите в гости! Зоомагазины в Юрюзани, Сатке и Усть-Катаве</title>
   <link rel="icon" href="assets/pushok-logo.png" type="image/png">
   <link rel="stylesheet" href="assets/fonts.css?v=1">
-  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="stylesheet" href="styles.css?v=15">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://pyshok.ru/#website",
+        "url": "https://pyshok.ru/",
+        "name": "Зоомагазин «Пушок»",
+        "inLanguage": "ru-RU",
+        "publisher": { "@id": "https://pyshok.ru/#organization" }
+      },
+      {
+        "@type": ["PetStore", "Organization"],
+        "@id": "https://pyshok.ru/#organization",
+        "name": "Зоомагазин «Пушок»",
+        "legalName": "ИП Бойко Степан Ильич",
+        "taxID": "741003303578",
+        "url": "https://pyshok.ru/",
+        "logo": "https://pyshok.ru/assets/pushok-logo-blue.png",
+        "image": "https://pyshok.ru/assets/og-cover.jpg",
+        "telephone": "+7-919-303-74-77",
+        "areaServed": ["Юрюзань", "Сатка", "Усть-Катав"],
+        "sameAs": [
+          "https://vk.com/zoopyshok",
+          "https://vk.com/pyshoksatka",
+          "https://vk.com/zoopyshokuk"
+        ],
+        "department": [
+          { "@id": "https://pyshok.ru/yuryuzan/#store" },
+          { "@id": "https://pyshok.ru/satka/#store" },
+          { "@id": "https://pyshok.ru/ust-katav/#store" }
+        ]
+      },
+      {
+        "@type": "PetStore",
+        "@id": "https://pyshok.ru/yuryuzan/#store",
+        "name": "Зоомагазин «Пушок» в Юрюзани",
+        "url": "https://pyshok.ru/yuryuzan/",
+        "image": "https://pyshok.ru/assets/yuryuzan-store.webp",
+        "telephone": "+7-919-303-74-77",
+        "parentOrganization": { "@id": "https://pyshok.ru/#organization" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ул. Зайцева, 11, ТК «Карнавал»",
+          "addressLocality": "Юрюзань",
+          "addressRegion": "Челябинская область",
+          "addressCountry": "RU"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 54.854655, "longitude": 58.419427 },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "10:00",
+            "closes": "20:00"
+          }
+        ],
+        "sameAs": ["https://vk.com/zoopyshok"],
+        "hasMap": "https://yandex.ru/maps/?text=%D0%AE%D1%80%D1%8E%D0%B7%D0%B0%D0%BD%D1%8C%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%97%D0%B0%D0%B9%D1%86%D0%B5%D0%B2%D0%B0%2C%2011"
+      },
+      {
+        "@type": "PetStore",
+        "@id": "https://pyshok.ru/satka/#store",
+        "name": "Зоомагазин «Пушок» в Сатке",
+        "url": "https://pyshok.ru/satka/",
+        "image": "https://pyshok.ru/assets/satka-dog.webp",
+        "telephone": "+7-919-303-74-77",
+        "parentOrganization": { "@id": "https://pyshok.ru/#organization" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ул. Пролетарская, 29А",
+          "addressLocality": "Сатка",
+          "addressRegion": "Челябинская область",
+          "addressCountry": "RU"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 55.040704, "longitude": 58.974731 },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "10:00",
+            "closes": "20:00"
+          }
+        ],
+        "sameAs": ["https://vk.com/pyshoksatka"],
+        "hasMap": "https://yandex.ru/maps/?text=%D0%A1%D0%B0%D1%82%D0%BA%D0%B0%2C%20%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2029%D0%90"
+      },
+      {
+        "@type": "PetStore",
+        "@id": "https://pyshok.ru/ust-katav/#store",
+        "name": "Зоомагазин «Пушок» в Усть-Катаве",
+        "url": "https://pyshok.ru/ust-katav/",
+        "image": "https://pyshok.ru/assets/ust-katav-store.webp",
+        "telephone": "+7-919-303-74-77",
+        "parentOrganization": { "@id": "https://pyshok.ru/#organization" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "просп. Кирилычева, 1, ТДЦ «Ольга»",
+          "addressLocality": "Усть-Катав",
+          "addressRegion": "Челябинская область",
+          "addressCountry": "RU"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "10:00",
+            "closes": "20:00"
+          }
+        ],
+        "sameAs": ["https://vk.com/zoopyshokuk"],
+        "hasMap": "https://yandex.ru/maps/?text=%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D1%82%D0%B0%D0%B2%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D1%8B%D1%87%D0%B5%D0%B2%D0%B0%2C%201"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 <div class="page">
@@ -165,6 +282,7 @@
               <a class="btn btn-blue btn-sm" href="https://yandex.ru/maps/?text=%D0%AE%D1%80%D1%8E%D0%B7%D0%B0%D0%BD%D1%8C%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%97%D0%B0%D0%B9%D1%86%D0%B5%D0%B2%D0%B0%2C%2011" target="_blank" rel="noopener">Маршрут →</a>
               <a class="call-link" href="tel:+79193037477">Позвонить</a>
             </div>
+            <a class="store-more" href="yuryuzan/">Зоомагазин в Юрюзани — подробнее →</a>
             <p class="tel-note">Ежедневно 10:00–20:00, без обеда и выходных<br>Телефон: +7 (919) 303-74-77</p>
           </div>
         </article>
@@ -182,6 +300,7 @@
               <a class="btn btn-blue btn-sm" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D1%82%D0%BA%D0%B0%2C%20%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2029%D0%90" target="_blank" rel="noopener">Маршрут →</a>
               <a class="call-link" href="tel:+79193037477">Позвонить</a>
             </div>
+            <a class="store-more" href="satka/">Зоомагазин в Сатке — подробнее →</a>
             <p class="tel-note">Ежедневно 10:00–20:00, без обеда и выходных<br>Телефон: +7 (919) 303-74-77</p>
           </div>
         </article>
@@ -199,6 +318,7 @@
               <a class="btn btn-blue btn-sm" href="https://yandex.ru/maps/?text=%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D1%82%D0%B0%D0%B2%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D1%8B%D1%87%D0%B5%D0%B2%D0%B0%2C%201" target="_blank" rel="noopener">Маршрут →</a>
               <a class="call-link" href="tel:+79193037477">Позвонить</a>
             </div>
+            <a class="store-more" href="ust-katav/">Зоомагазин в Усть-Катаве — подробнее →</a>
             <p class="tel-note">Ежедневно 10:00–20:00, без обеда и выходных<br>Телефон: +7 (919) 303-74-77 (доб. 202)</p>
           </div>
         </article>
