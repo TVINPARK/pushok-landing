@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tvinpark.github.io/pushok-landing/sitemap.xml
+Sitemap: https://pyshok.ru/sitemap.xml
